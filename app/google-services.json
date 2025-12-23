@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "891581484610",
+    "project_id": "davaleba3-23e77",
+    "storage_bucket": "davaleba3-23e77.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:891581484610:android:301cbe84fc6cbe13a527db",
+        "android_client_info": {
+          "package_name": "com.example.davaleba3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFcb3y7QdOyQYb-3rnTu4Af6gfuSnWivY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
